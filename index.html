@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulari d'incidències de l'Institut Pedralbes</title>
+</head>
+<body>
+
+<a href="href=#main">Formulari</a>
+
+    <header>
+        <h1>Institut Pedralbes</h1>
+        <img src="logoINSPedralbes.jpg" alt="logo de l'Institut Pedralbes">
+        <h2>FORMULARI D'INCIDÈNCIES</h2>
+    </header>
+
+    <main id="principal">
+        <form action="http://daw.inspedralbes.cat/form/action.php" method="post"></form>
+            <fieldset>
+                <legend>Dades de la incidència</legend>
+                <p>Omple els camps següents del formulari per enviar l'incidència</p>
+                    <label for="email">Email: </label>
+                        <input type="text" id="email" name="email" placeholder="Introdueix el teu email" required>
+                        <br><br>
+                    <label for="aula">Aula: </label>
+                        <input style="width: 270px;" type="text" id="aula" name="aula" placeholder="Introdueix l'aula on s'ha produït la incidència" required>
+                        <br><br>
+                    <label for="incidencia">Problema: </label><br>
+                        <textarea name="incidencia" rows="10" cols="40" placeholder="Explica la incidència" required></textarea>
+                        <br><br>
+                    <button type="submit">Enviar</button>
+                
+            </fieldset>
+        </form>
+    </main>
+    
+</body>
+</html>
